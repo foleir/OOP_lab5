@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -Wpedantic -Xlinker --dependency-file=CMakeFiles/tests.dir/link.d CMakeFiles/tests.dir/tests/test.cpp.o CMakeFiles/tests.dir/src/memory_resource.cpp.o -o tests  lib/libgtest_main.a lib/libgtest.a
